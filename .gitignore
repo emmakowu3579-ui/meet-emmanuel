@@ -1,0 +1,18 @@
+# Local secrets — never commit your API key
+.env
+
+# Python / uv environments & caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Built vector index (re-generated from data/raw/)
+data/vector_store/
+
+# OS / IDE noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

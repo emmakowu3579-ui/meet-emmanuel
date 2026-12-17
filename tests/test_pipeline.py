@@ -17,7 +17,6 @@ from digital_twin.loader import Document, load_documents, load_file
 from digital_twin.rag import DigitalTwinRAG
 from digital_twin.vector_store import NumpyVectorStore
 
-
 # ---------------------------------------------------------------------------
 # Helpers for deterministic offline RAG testing
 # ---------------------------------------------------------------------------
